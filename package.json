@@ -1,0 +1,18 @@
+{
+  "name": "claude-desktop-deepseek-gateway",
+  "version": "0.1.0",
+  "description": "A tiny local Anthropic-compatible gateway for Claude Desktop and DeepSeek V4 Pro / Flash.",
+  "main": "deepseek-anthropic-gateway.js",
+  "scripts": {
+    "start": "node deepseek-anthropic-gateway.js",
+    "check": "node --check deepseek-anthropic-gateway.js"
+  },
+  "keywords": [
+    "claude-desktop",
+    "deepseek",
+    "anthropic",
+    "gateway",
+    "proxy"
+  ],
+  "license": "MIT"
+}
